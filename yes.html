@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💖</title>
+  <link rel="stylesheet" href="love.css" />
+
+  <style>
+    body {
+      overflow: hidden;
+      position: relative;
+      text-align: center;
+    }
+
+    /* Soft scrolling background lyrics */
+    .lyrics-background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 200%;
+      height: 100%;
+      font-size: clamp(40px, 8vw, 120px);
+      color: rgba(255, 255, 255, 0.12);
+      white-space: nowrap;
+      pointer-events: none;
+      animation: scrollLyrics 35s linear infinite;
+      display: flex;
+      align-items: center;
+      filter: blur(1px);
+    }
+
+    @keyframes scrollLyrics {
+      from {
+        transform: translateX(0);
+      }
+      to {
+        transform: translateX(-50%);
+      }
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+      margin-top: 120px;
+      padding: 20px;
+    }
+
+    .content h1 {
+      font-size: clamp(32px, 6vw, 60px);
+      color: white;
+      text-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+    }
+
+    .content h2 {
+      font-size: clamp(22px, 5vw, 36px);
+      color: white;
+      text-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+    }
+
+    .content h3 {
+      color: black;
+    }
+
+    .content p {
+      color: black;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Moving faded lyrics background -->
+  <div class="lyrics-background">
+    Elizabeth Star Baker ❤️ Forever & Always • 
+    6 Months Strong • My Favorite Person • 
+    You Mean Everything To Me • I Love You • 
+    Elizabeth Star Baker ❤️ Forever & Always • 
+    6 Months Strong • My Favorite Person • 
+    You Mean Everything To Me • I Love You • 
+  </div>
+
+  <div class="content">
+    <h1>Yayyy Elizabeth!! 💖💖💖</h1>
+    <h2>I love you ❤️</h2>
+    <h3>Happy 6 Month Anniversary</h3>
+    <h4>wow 6 months. Thank you for Everything</h4>
+    <h5>Thank you for loving me</h5>
+    <p>These have been the best 6 months of my life.</p>
+  </div>
+
+  <!-- Your WAV Song -->
+  <audio autoplay>
+    <source src="love.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- Floating Hearts -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "💖";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 20 + 20 + "px";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }
+
+    setInterval(createHeart, 300);
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+body {
+  background: linear-gradient(135deg, #ff9ecf, #ffd6e8);
+  font-family: 'Poppins', Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  font-size: clamp(28px, 6vw, 50px);
+  color: white;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+h2 {
+  font-size: clamp(22px, 5vw, 36px);
+  color: white;
+}
+
+.buttons {
+  margin-top: 40px;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: clamp(18px, 4vw, 24px);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.yes-button {
+  background-color: #ff4da6;
+  color: white;
+  box-shadow: 0 8px 20px rgba(255, 0, 128, 0.4);
+}
+
+.yes-button:hover {
+  transform: scale(1.1);
+}
+
+.no-button {
+  background-color: #555;
+  color: white;
+  margin-left: 20px;
+}
+
+.no-button:hover {
+  transform: scale(0.95);
+}
+
+/* Floating hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 24px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
